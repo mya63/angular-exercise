@@ -1,12 +1,25 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('angular-exercise');
+  // Korrekte Typen:
+  thestring: string = "Hallo Welt";
+  thenumber: number = 2000;
+  theboolean: boolean = true;
+  theNumbers: number[] = [100, 200, 300];
+  theBooleans: boolean[] = [true, false];
+  theFinalBoss: (number | string)[] = [1, 2, "ok"];
+
+  constructor() {
+    this.thestring = "Test erfolgreich";
+    this.thenumber = 4000;
+    this.theboolean = false;
+    this.theNumbers = [10, 20, 30];
+    this.theBooleans = [true, true, false];
+    this.theFinalBoss = [99, "Endgegner"];
+  }
 }
